@@ -1,0 +1,2 @@
+uv init
+uv add laspy pandas scikit-learn matplotlib plotly

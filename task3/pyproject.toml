@@ -1,0 +1,15 @@
+[project]
+name = "task3"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "laspy>=2.7.0",
+    "matplotlib>=3.10.9",
+    "pandas>=3.0.3",
+    "plotly>=6.7.0",
+    "scikit-learn>=1.8.0",
+    "torch>=2.12.0",
+    "torch-geometric>=2.7.0",
+]
